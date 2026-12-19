@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Padlet 教學實作室｜教師研習</title>
+<meta name="description" content="跟著林獻升老師，從 17 份 Padlet 真實課堂範例和可下載教材，完成你的第一面互動看板。">
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap"><a href="#home" class="brand"><img src="lssh-bio.jpg" alt="麗山生物" width="66" height="52">Padlet 教學實作室</a>
+<nav><a href="#intro" aria-label="認識 Padlet"><span>認識 Padlet</span><span>認識</span></a><a href="#examples" aria-label="示範看板"><span>示範看板</span><span>範例</span></a><a href="#guide" aria-label="操作教學"><span>操作教學</span><span>操作</span></a><a href="#kits" aria-label="教材下載"><span>教材下載</span><span>教材</span></a><a href="#more" aria-label="延伸資源"><span>延伸資源</span><span>資源</span></a></nav>
+<div class="tools"><div class="scale" role="group" aria-label="調整文字大小">
+<button id="less" aria-label="縮小字體" title="縮小字體">A−</button><button id="reset" title="還原字體" aria-label="還原字體">100%</button><button id="bigger" aria-label="放大字體" title="放大字體">A＋</button></div>
+<button id="full" title="全螢幕" aria-label="全螢幕" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button>
+<button class="outline" id="qr"><i data-icon="qr"></i><span>研習入口</span></button></div></div></header>
+<main id="home">
+<div class="hero"><div class="wrap"><div class="copy"><div class="eyebrow"><i data-icon="school"></i>教師研習　／　120 分鐘</div>
+<h1>Padlet 教學實作室</h1>
+<p>從一張觀察照片到全班的討論牆，跟著 17 個範例和 3 套練習教材，做出下一堂課就能用的看板。</p>
+<div class="actions"><a class="btn" href="#intro"><i data-icon="book"></i>認識 Padlet</a><a class="btn light" href="#kits"><i data-icon="down"></i>下載練習教材</a></div><div class="credit">臺北市麗山高中林獻升老師製作　<a href="mailto:frog@lssh.tp.edu.tw">frog@lssh.tp.edu.tw</a></div></div>
+<img alt="戴眼鏡的樹蛙老師在山林裡讀書" src="field.svg"></div></div>
+<section id="intro" class="wrap">
+<div class="between"><h2>認識 Padlet</h2><button id="playSlides"><i data-icon="board"></i>投影教學簡報</button></div>
+<div id="introTabs" role="group" aria-label="開場介紹"></div>
+<div id="introBody"></div>
+</section>
+<section id="examples" class="wrap"><div class="between"><h2>示範看板 <small>17</small></h2><label class="search"><i data-icon="search"></i><input id="search" type="search" placeholder="搜尋主題或關鍵字" aria-label="搜尋示範看板"></label></div>
+<div id="filters" class="actions"></div><div id="cards" class="grid"></div>
+<div class="between pages"><span id="count" aria-live="polite"></span><div id="pages" class="actions"></div></div>
+<div id="compare"></div></section>
+<div class="tint"><section id="guide" class="wrap"><div class="between"><h2>跟著做一面看板</h2><a class="btn" target="_blank" rel="noopener" href="https://padlet.com/dashboard"><i data-icon="plus"></i>開啟 Padlet</a></div>
+<p>從建立到分享，完成一個步驟就勾選。進度保存在這台裝置。</p><div class="manual"><aside><div id="progress"></div><div id="chapters"></div></aside><div id="lesson"></div></div></section></div>
+<section id="kits" class="wrap"><div class="between"><h2>下載練習教材</h2><a class="btn" download href="classroom.zip"><i data-icon="down"></i>全部教材 ZIP</a></div><p>三套模擬教材，解壓縮後即可分次上傳。先選一個情境，打開檔案清單看示範步驟。</p><div id="packs" class="grid"></div></section>
+<section id="more" class="wrap"><h2>圖卡與延伸資源</h2><p>點選圖卡放大投影，或開啟原始貼文。實際功能會依裝置、帳號方案及工作區設定而異。</p><div id="tips"></div><div id="resources"></div></section>
+</main>
+<footer><div class="wrap between"><div class="signature"><img alt="麗山生物" src="lssh-bio.jpg"><span>臺北市麗山高中林獻升老師製作　<a href="mailto:frog@lssh.tp.edu.tw">frog@lssh.tp.edu.tw</a></span></div><a href="#home">回到頁首</a></div></footer>
+<dialog id="pop" aria-labelledby="modalTitle"><div class="between cap"><h3 id="modalTitle"></h3><button aria-label="關閉" id="close">×</button></div><div id="modal"></div></dialog><div role="status" id="notice"></div>
+<script src="content.js"></script><script src="guide.js"></script><script src="kits.js"></script><script src="app.js"></script><script src="intro.js"></script></html>
